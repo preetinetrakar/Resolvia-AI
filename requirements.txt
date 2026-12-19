@@ -1,0 +1,42 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# AI orchestration
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+langchain-anthropic
+
+# LLM providers
+google-genai
+anthropic
+
+# RAG and embeddings
+chromadb
+sentence-transformers
+
+# Database and validation
+sqlalchemy
+pydantic
+python-dotenv
+
+# MCP
+mcp
+
+# Frontend
+streamlit
+
+# Testing
+pytest
+pytest-asyncio
+
+# Observability
+langfuse
+
+# Utilities
+tenacity
+pandas
+httpx
